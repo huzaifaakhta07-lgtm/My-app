@@ -1,0 +1,11 @@
+
+  "name": "WOKR H&D",
+  "short_name": "WOKR",
+  "start_url": "/My-app/",
+  "scope": "/My-app/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1565c0",
+  "description": "Worker Hours and Date Tracker",
+  "icons": []
+}
